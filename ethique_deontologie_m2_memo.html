@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche mémo — La déontologie vis-à-vis du client</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Éthique et déontologie <span>/</span> Module 2</div><h1>La déontologie vis-à-vis du client</h1><p class="sous">Fiche mémo — intérêt du client, conflits d'intérêts, données, fragilité, réclamations</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="ETHIQUE_M2_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2><span class="num">1 ·</span>Agir au mieux des intérêts du client</h2>
+<div class="carte">
+<p>Placer les besoins du client <b>avant</b> l'objectif commercial, la rémunération ou le produit maison, à chaque étape : conception, vente, suivi.</p>
+<table><thead><tr><th>Outil</th><th>Ce qu'il garantit</th></tr></thead><tbody>
+<tr><td><b>Gouvernance des produits</b></td><td>Chaque produit a un <b>marché cible</b> ; le vendre en dehors se justifie.</td></tr>
+<tr><td><b>Politique de rémunération</b></td><td>Les objectifs des vendeurs ne doivent pas pousser à recommander un produit moins adapté.</td></tr>
+<tr><td><b>Politique de conflits d'intérêts</b></td><td>Écrite, connue, appliquée, avec un registre tenu par la conformité.</td></tr>
+<tr><td><b>Politique cadeaux</b></td><td>Voir module 3.</td></tr>
+</tbody></table>
+</div>
+<h2><span class="num">2 ·</span>Les conflits d'intérêts</h2>
+<div class="carte">
+<table><thead><tr><th>Étape</th><th>Ce que cela signifie</th></tr></thead><tbody>
+<tr><td>1. Identifier</td><td>Repérer les situations où l'intérêt du conseiller ou de l'établissement diverge de celui du client.</td></tr>
+<tr><td>2. Prévenir et gérer</td><td>Séparer les fonctions, neutraliser la rémunération, faire valider, se déporter.</td></tr>
+<tr><td>3. Informer</td><td>En <b>dernier recours</b>, clairement et avant la vente.</td></tr>
+<tr><td>4. Tracer</td><td>Déclarer à la conformité, inscrire au registre.</td></tr>
+</tbody></table>
+<div class="enc al"><span class="t">UN BLANC-SEING ? NON</span>Informer le client d'un conflit ne dispense jamais de lui recommander ce qui lui convient.</div>
+</div>
+<h2><span class="num">3 ·</span>La protection des données</h2>
+<div class="carte">
+<div class="duo"><div><div class="h">Les textes</div><b>RGPD</b> (règlement (UE) 2016/679) et loi Informatique et Libertés. Autorité : la <b>CNIL</b>. Sanction : jusqu'à <b>20 M€ ou 4 %</b> du chiffre d'affaires mondial.</div><div><div class="h">Les principes</div>Licéité et transparence · finalité · <b>minimisation</b> · exactitude · durée de conservation limitée · sécurité · responsabilité.</div></div>
+<table><thead><tr><th>Le client demande…</th><th>Ce que vous faites</th></tr></thead><tbody>
+<tr><td>Accès, rectification, effacement, opposition, portabilité</td><td>Transmettre sans délai au DPO : réponse sous <b>1 mois</b>, prolongeable de 2 mois si la demande est complexe.</td></tr>
+<tr><td>Rien, mais un incident survient</td><td>Signaler immédiatement : notification à la CNIL sous <b>72 heures</b> si risque.</td></tr>
+</tbody></table>
+<div class="enc al"><span class="t">DONNÉES SENSIBLES</span>Santé (questionnaire d'assurance emprunteur), opinions, origine : accès strictement réservé, jamais de commentaire dans les outils commerciaux (art. 9 RGPD).</div>
+</div>
+<h2><span class="num">4 ·</span>La fragilité financière</h2>
+<div class="carte">
+<div class="enc"><span class="t">ART. L. 312-1-3 ET R. 312-4-3 CMF</span>Critères de détection, pour les personnes physiques hors besoins professionnels : <b>irrégularités ou incidents répétés pendant 3 mois consécutifs</b> (au moins 5 sur un même mois) ; montant des <b>ressources</b> portées au compte ; inscription <b>3 mois consécutifs au FCC</b> ; <b>recevabilité d'un dossier de surendettement</b>.</div>
+<table><thead><tr><th>Ce que le client fragile obtient</th><th>Le détail</th></tr></thead><tbody>
+<tr><td>Plafonnement des frais d'incidents</td><td><b>25 € par mois</b> pour tout client identifié fragile.</td></tr>
+<tr><td>L'offre spécifique</td><td>Proposée par écrit, <b>3 € par mois</b> au plus : carte à autorisation systématique, virements, prélèvements, alertes, et frais d'incidents plafonnés à <b>20 € par mois et 200 € par an</b>.</td></tr>
+<tr><td>Un accompagnement</td><td>Orientation vers un Point conseil budget si nécessaire.</td></tr>
+</tbody></table>
+<p>À distinguer du <b>droit au compte</b> (art. L. 312-1 CMF) : la Banque de France désigne un établissement tenu d'ouvrir un compte avec les services bancaires de base, gratuitement.</p>
+<div class="enc ci"><span class="t">MONTANTS À VÉRIFIER</span>Les montants et le contenu de l'offre spécifique évoluent : vérifier la version en vigueur avant chaque diffusion.</div>
+</div>
+<h2><span class="num">5 ·</span>La vulnérabilité</h2>
+<div class="carte">
+<div class="duo"><div><div class="h">Les signaux</div>Difficulté de compréhension, tiers qui répond à la place du client, retraits ou virements inhabituels, changement de bénéficiaire, deuil, maladie, perte d'emploi, mesure de protection.</div><div><div class="h">Les réflexes</div>Prendre le temps, reformuler, écrire, proposer un second rendez-vous ; ne pas vendre ce qui n'est pas compris ; vérifier qui signe (curatelle, tutelle) ; alerter en cas de suspicion d'<b>abus de faiblesse</b> (art. 223-15-2 C. pén.).</div></div>
+</div>
+<h2><span class="num">6 ·</span>Le traitement des réclamations</h2>
+<div class="carte">
+<div class="enc"><span class="t">RECOMMANDATION ACPR 2022-R-01</span>Réclamation = déclaration actant le <b>mécontentement</b> d'un client envers un professionnel, quel que soit le canal. Une demande d'information ou de prestation n'en est pas une.</div>
+<table><thead><tr><th>Délai</th><th>Point de départ</th><th>Texte</th></tr></thead><tbody>
+<tr><td><b>10 jours ouvrables</b> max. : accusé de réception</td><td>Envoi de la réclamation</td><td>Recommandation ACPR 2022-R-01</td></tr>
+<tr><td><b>2 mois</b> max. : réponse</td><td>Envoi de la réclamation</td><td>Recommandation ACPR 2022-R-01</td></tr>
+<tr><td><b>15 jours ouvrables</b> (35 max.) : services de paiement</td><td>Réception</td><td>Art. L. 133-45 CMF</td></tr>
+<tr><td><b>1 an</b> pour saisir le médiateur</td><td>Réclamation écrite au professionnel</td><td>Art. L. 612-2 C. consom.</td></tr>
+<tr><td><b>90 jours</b> : avis du médiateur</td><td>Dossier complet</td><td>Code de la consommation</td></tr>
+</tbody></table>
+<table><thead><tr><th>Domaine</th><th>Médiateur</th></tr></thead><tbody>
+<tr><td>Assurance</td><td>La Médiation de l'Assurance, ou le médiateur indiqué au contrat.</td></tr>
+<tr><td>Banque, crédit, paiement</td><td>Le médiateur bancaire de l'établissement (propre ou mutualisé, par ex. auprès de la FBF).</td></tr>
+<tr><td>Placements financiers</td><td>Le médiateur de l'AMF, ou le médiateur bancaire au choix du client.</td></tr>
+</tbody></table>
+</div>
+<h2><span class="num">7 ·</span>Ce qui tombe à l'examen</h2>
+<div class="carte">
+<ol class="q"><li>Informer d'un conflit d'intérêts est un dernier recours, pas un blanc-seing.</li><li>RGPD : réponse sous 1 mois ; violation notifiée sous 72 heures ; pas de donnée de santé dans un outil commercial.</li><li>Fragilité : 4 critères réglementaires ; offre spécifique à 3 € par mois ; frais plafonnés.</li><li>Réclamation : 10 jours ouvrables pour l'accusé, 2 mois pour la réponse, puis médiateur gratuit.</li><li>Le médiateur se saisit après une réclamation écrite, dans l'année.</li></ol>
+</div>
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+</body></html>
