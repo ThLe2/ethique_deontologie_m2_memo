@@ -60,7 +60,7 @@ footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 1
 @media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
 @media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}</style></head>
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}.src{font-size:13px;color:var(--gris-moyen);margin:26px 2px 0}@media print{h2{break-after:avoid;page-break-after:avoid}.carte{box-shadow:none}.carte>*:first-child{break-before:avoid}.carte,ol.q,table,.src{break-inside:avoid}td:first-child{white-space:normal!important;width:26%}footer{break-before:avoid;margin-top:14px}.src{margin-top:14px}}</style></head>
 <body>
 <header class="bandeau"><div class="wrap">
  <div class="chapitre">Éthique et déontologie <span>/</span> Module 2</div><h1>La déontologie vis-à-vis du client</h1><p class="sous">Fiche mémo — intérêt du client, conflits d'intérêts, données, fragilité, réclamations</p>
@@ -89,23 +89,22 @@ td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-t
 </div>
 <h2><span class="num">3 ·</span>La protection des données</h2>
 <div class="carte">
-<div class="duo"><div><div class="h">Les textes</div><b>RGPD</b> (règlement (UE) 2016/679) et loi Informatique et Libertés. Autorité : la <b>CNIL</b>. Sanction : jusqu'à <b>20 M€ ou 4 %</b> du chiffre d'affaires mondial.</div><div><div class="h">Les principes</div>Licéité et transparence · finalité · <b>minimisation</b> · exactitude · durée de conservation limitée · sécurité · responsabilité.</div></div>
+<div class="duo"><div><div class="h">Les textes</div><b>RGPD</b> (règlement (UE) 2016/679) et loi Informatique et Libertés. Autorité : la <b>CNIL</b>. Sanction : jusqu'à <b><span data-x="rgpd_amende_max/1000000">20</span> M€ ou <span data-x="rgpd_amende_ca_pct*100">4</span> %</b> du chiffre d'affaires mondial.</div><div><div class="h">Les principes</div>Licéité et transparence · finalité · <b>minimisation</b> · exactitude · durée de conservation limitée · sécurité · responsabilité.</div></div>
 <table><thead><tr><th>Le client demande…</th><th>Ce que vous faites</th></tr></thead><tbody>
-<tr><td>Accès, rectification, effacement, opposition, portabilité</td><td>Transmettre sans délai au DPO : réponse sous <b>1 mois</b>, prolongeable de 2 mois si la demande est complexe.</td></tr>
-<tr><td>Rien, mais un incident survient</td><td>Signaler immédiatement : notification à la CNIL sous <b>72 heures</b> si risque.</td></tr>
+<tr><td>Accès, rectification, effacement, opposition, portabilité</td><td>Transmettre sans délai au DPO : réponse sous <b><span data-x="rgpd_acces_mois">1</span> mois</b>, prolongeable de <span data-x="rgpd_prolongation_mois">2</span> mois si la demande est complexe.</td></tr>
+<tr><td>Rien, mais un incident survient</td><td>Signaler immédiatement : notification à la CNIL sous <b><span data-x="rgpd_violation_heures">72</span> heures</b> si risque.</td></tr>
 </tbody></table>
 <div class="enc al"><span class="t">DONNÉES SENSIBLES</span>Santé (questionnaire d'assurance emprunteur), opinions, origine : accès strictement réservé, jamais de commentaire dans les outils commerciaux (art. 9 RGPD).</div>
 </div>
 <h2><span class="num">4 ·</span>La fragilité financière</h2>
 <div class="carte">
-<div class="enc"><span class="t">ART. L. 312-1-3 ET R. 312-4-3 CMF</span>Critères de détection, pour les personnes physiques hors besoins professionnels : <b>irrégularités ou incidents répétés pendant 3 mois consécutifs</b> (au moins 5 sur un même mois) ; montant des <b>ressources</b> portées au compte ; inscription <b>3 mois consécutifs au FCC</b> ; <b>recevabilité d'un dossier de surendettement</b>.</div>
+<div class="enc"><span class="t">ART. L. 312-1-3 ET R. 312-4-3 CMF</span>Critères de détection, pour les personnes physiques hors besoins professionnels : <b>irrégularités ou incidents répétés pendant <span data-x="deonto_fragilite_mois">3</span> mois consécutifs</b> (ou <b><span data-x="deonto_fragilite_incidents_mois">5</span> sur un même mois</b>, ce qui suffit) ; montant des <b>ressources</b> portées au compte ; inscription <b><span data-x="deonto_fragilite_mois">3</span> mois consécutifs au FCC</b> ; <b>recevabilité d'un dossier de surendettement</b>.</div>
 <table><thead><tr><th>Ce que le client fragile obtient</th><th>Le détail</th></tr></thead><tbody>
-<tr><td>Plafonnement des frais d'incidents</td><td><b>25 € par mois</b> pour tout client identifié fragile.</td></tr>
-<tr><td>L'offre spécifique</td><td>Proposée par écrit, <b>3 € par mois</b> au plus : carte à autorisation systématique, virements, prélèvements, alertes, et frais d'incidents plafonnés à <b>20 € par mois et 200 € par an</b>.</td></tr>
+<tr><td>Plafonnement des frais d'incidents</td><td><b><span data-x="deonto_frais_fragile_mois">25</span> € par mois</b> pour tout client identifié fragile : c'est un engagement des banques, appliqué automatiquement.</td></tr>
+<tr><td>L'offre spécifique</td><td>Proposée par écrit, <b><span data-x="deonto_offre_specifique_max">3</span> € par mois</b> au plus : carte à autorisation systématique, virements, prélèvements, alertes, et frais d'incidents plafonnés à <b><span data-x="deonto_frais_offre_mois">20</span> € par mois et <span data-x="deonto_frais_offre_an">200</span> € par an</b>.</td></tr>
 <tr><td>Un accompagnement</td><td>Orientation vers un Point conseil budget si nécessaire.</td></tr>
 </tbody></table>
 <p>À distinguer du <b>droit au compte</b> (art. L. 312-1 CMF) : la Banque de France désigne un établissement tenu d'ouvrir un compte avec les services bancaires de base, gratuitement.</p>
-<div class="enc ci"><span class="t">MONTANTS À VÉRIFIER</span>Les montants et le contenu de l'offre spécifique évoluent : vérifier la version en vigueur avant chaque diffusion.</div>
 </div>
 <h2><span class="num">5 ·</span>La vulnérabilité</h2>
 <div class="carte">
@@ -113,13 +112,13 @@ td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-t
 </div>
 <h2><span class="num">6 ·</span>Le traitement des réclamations</h2>
 <div class="carte">
-<div class="enc"><span class="t">RECOMMANDATION ACPR 2022-R-01</span>Réclamation = déclaration actant le <b>mécontentement</b> d'un client envers un professionnel, quel que soit le canal. Une demande d'information ou de prestation n'en est pas une.</div>
+<div class="enc"><span class="t">RECOMMANDATION ACPR 2024-R-02</span>Réclamation = expression d'un <b>mécontentement</b> envers un professionnel, quel que soit le canal. Une demande d'information ou de prestation n'en est pas une. Si le client se plaint <b>à l'oral</b> et que vous ne pouvez pas le satisfaire tout de suite, invitez-le à <b>écrire</b> : les délais courent à partir de cet écrit.</div>
 <table><thead><tr><th>Délai</th><th>Point de départ</th><th>Texte</th></tr></thead><tbody>
-<tr><td><b>10 jours ouvrables</b> max. : accusé de réception</td><td>Envoi de la réclamation</td><td>Recommandation ACPR 2022-R-01</td></tr>
-<tr><td><b>2 mois</b> max. : réponse</td><td>Envoi de la réclamation</td><td>Recommandation ACPR 2022-R-01</td></tr>
-<tr><td><b>15 jours ouvrables</b> (35 max.) : services de paiement</td><td>Réception</td><td>Art. L. 133-45 CMF</td></tr>
-<tr><td><b>1 an</b> pour saisir le médiateur</td><td>Réclamation écrite au professionnel</td><td>Art. L. 612-2 C. consom.</td></tr>
-<tr><td><b>90 jours</b> : avis du médiateur</td><td>Dossier complet</td><td>Code de la consommation</td></tr>
+<tr><td><b><span data-x="reclamation_accuse_jours">10</span> jours ouvrables</b> max. : accusé de réception</td><td>Envoi de la réclamation écrite</td><td>Recommandation ACPR 2024-R-02</td></tr>
+<tr><td><b><span data-x="reclamation_reponse_mois">2</span> mois</b> max. : réponse</td><td>Envoi de la réclamation écrite</td><td>Recommandation ACPR 2024-R-02</td></tr>
+<tr><td><b><span data-x="reclamation_paiement_jours">15</span> jours ouvrables</b> (<span data-x="reclamation_paiement_max_jours">35</span> max.) : services de paiement</td><td>Réception</td><td>Art. L. 133-45 CMF</td></tr>
+<tr><td><b><span data-x="mediateur_saisine_ans">1</span> an</b> pour saisir le médiateur</td><td>Réclamation écrite au professionnel</td><td>Art. L. 612-2 C. consom.</td></tr>
+<tr><td><b><span data-x="mediateur_avis_jours">90</span> jours</b> : avis du médiateur</td><td>Dossier complet</td><td>Code de la consommation</td></tr>
 </tbody></table>
 <table><thead><tr><th>Domaine</th><th>Médiateur</th></tr></thead><tbody>
 <tr><td>Assurance</td><td>La Médiation de l'Assurance, ou le médiateur indiqué au contrat.</td></tr>
@@ -127,11 +126,19 @@ td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-t
 <tr><td>Placements financiers</td><td>Le médiateur de l'AMF, ou le médiateur bancaire au choix du client.</td></tr>
 </tbody></table>
 </div>
-<h2><span class="num">7 ·</span>Ce qui tombe à l'examen</h2>
+<h2><span class="num">7 ·</span>À retenir</h2>
 <div class="carte">
-<ol class="q"><li>Informer d'un conflit d'intérêts est un dernier recours, pas un blanc-seing.</li><li>RGPD : réponse sous 1 mois ; violation notifiée sous 72 heures ; pas de donnée de santé dans un outil commercial.</li><li>Fragilité : 4 critères réglementaires ; offre spécifique à 3 € par mois ; frais plafonnés.</li><li>Réclamation : 10 jours ouvrables pour l'accusé, 2 mois pour la réponse, puis médiateur gratuit.</li><li>Le médiateur se saisit après une réclamation écrite, dans l'année.</li></ol>
+<ol class="q"><li>Informer d'un conflit d'intérêts est un dernier recours, pas un blanc-seing.</li><li>RGPD : réponse sous <span data-x="rgpd_acces_mois">1</span> mois ; violation notifiée sous <span data-x="rgpd_violation_heures">72</span> heures ; pas de donnée de santé dans un outil commercial.</li><li>Fragilité : 4 critères réglementaires ; offre spécifique à <span data-x="deonto_offre_specifique_max">3</span> € par mois ; frais plafonnés.</li><li>Réclamation : <span data-x="reclamation_accuse_jours">10</span> jours ouvrables pour l'accusé, <span data-x="reclamation_reponse_mois">2</span> mois pour la réponse, puis médiateur gratuit.</li><li>Le médiateur se saisit après une réclamation écrite, dans l'année.</li></ol>
 </div>
 
+<p class="src"><b>Sources consultées le 18 décembre 2026.</b> ACPR, recommandation 2024-R-02 du 2 juillet 2024 sur le traitement des réclamations · CMF, art. R. 312-4-3 · Banque de France, offre spécifique et plafonnement des frais d'incidents. Les autres textes applicables sont cités au fil de la fiche.</p>
 <footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
 </div>
+<script>
+/* Montants et délais lus dans les paramètres du LMS ; à défaut, valeurs inscrites dans la page. */
+(function(){var P={"deonto_fragilite_incidents_mois": 5, "deonto_fragilite_mois": 3, "deonto_frais_fragile_mois": 25, "deonto_frais_offre_an": 200, "deonto_frais_offre_mois": 20, "deonto_offre_specifique_max": 3, "mediateur_avis_jours": 90, "mediateur_saisine_ans": 1, "reclamation_accuse_jours": 10, "reclamation_paiement_jours": 15, "reclamation_paiement_max_jours": 35, "reclamation_reponse_mois": 2, "rgpd_acces_mois": 1, "rgpd_amende_ca_pct": 0.04, "rgpd_amende_max": 20000000, "rgpd_prolongation_mois": 2, "rgpd_violation_heures": 72},U="https://ibkvyjlglwufxvzxnysa.supabase.co/rest/v1/parametres_parcours?select=cle,valeur&cle=in.("+Object.keys(P).join(",")+")&apikey=sb_publishable_xUfZHSOHf4TnBRRyzU_qJA_TcXIMSKX";
+function calc(){document.querySelectorAll("[data-x]").forEach(function(e){try{var v=new Function(Object.keys(P).join(","),"return ("+e.dataset.x+")").apply(null,Object.keys(P).map(function(k){return P[k];}));
+if(isFinite(v))e.textContent=Number(v.toFixed(4)).toLocaleString("fr-FR");}catch(x){}});}
+fetch(U).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(l){l.forEach(function(o){if(o.valeur!==null)P[o.cle]=Number(o.valeur);});calc();document.documentElement.setAttribute("data-param","ok");}).catch(function(){});})();
+</script>
 </body></html>
